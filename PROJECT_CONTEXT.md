@@ -26,6 +26,8 @@ Die allgemeinen Arbeits-, Git-, Veröffentlichungs- und Repository-Datenschutzre
 
 ## Build, Test und Release
 
+- Für öffentliche Betas und Finals erzeugt das Paketierungsskript eine gemeinsame `SHA256SUMS.txt` für DMG und ZIP. Die Release-Skripte laden nur diese Prüfsummendatei hoch.
+
 - Fuer normale Entwicklungspruefungen ausschliesslich `swift build` und
   `swift test` verwenden. Sie erzeugen keine Release-Pakete und oeffnen die
   App nicht.
