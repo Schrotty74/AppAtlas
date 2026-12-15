@@ -50,15 +50,15 @@ Das Skript:
 1. verlangt, dass der aktuelle Branch `dev` ist,
 2. bleibt auf `dev` und wechselt keine Branches,
 3. baut das Beta-Paket ueber die Release-Skriptlogik,
-4. erzeugt ZIP, DMG und SHA256-Dateien fuer Beta,
-5. speichert ZIP, DMG, SHA256 und Release Notes unter
+4. erzeugt ZIP, DMG und eine gemeinsame `SHA256SUMS.txt` für die Beta,
+5. speichert ZIP, DMG, `SHA256SUMS.txt` und Release Notes unter
    `Backup/releases/beta/<version>/`,
 6. erstellt aus dem aktuellen Dev-Arbeitsbaum einen Commit auf `beta`,
 7. pusht `beta` automatisch nach GitHub,
 8. schreibt englische Release Notes ohne technische Metadaten in eine Datei,
    liest dafuer Commit-Bodies seit dem letzten Beta-Tag und sortiert die
    Eintraege automatisch in `New`, `Fixed`, `Improved` und `Privacy`,
-9. erstellt den GitHub-Prerelease automatisch mit ZIP, DMG, SHA256-Dateien
+9. erstellt den GitHub-Prerelease automatisch mit ZIP, DMG, `SHA256SUMS.txt`
    und den Release Notes.
 
 Die Beta-Version wird als Parameter uebergeben. Ohne Parameter verwendet das
@@ -79,8 +79,8 @@ Das Skript:
 2. wechselt auf `beta`,
 3. übernimmt `beta` per Fast-Forward nach `main`,
 4. baut das Final-Paket ueber die Release-Skriptlogik,
-5. erzeugt ZIP, DMG und SHA256-Dateien fuer Final,
-6. speichert ZIP, DMG und SHA256 unter
+5. erzeugt ZIP, DMG und eine gemeinsame `SHA256SUMS.txt` für das Final,
+6. speichert ZIP, DMG und `SHA256SUMS.txt` unter
    `Backup/releases/final/<version>/`,
 7. pusht `main` automatisch nach GitHub.
 

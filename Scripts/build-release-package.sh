@@ -94,8 +94,7 @@ esac
 app_bundle="$release_directory/$app_bundle_name"
 zip_file="$backup_directory/$artifact_base_name.zip"
 dmg_file="$backup_directory/$artifact_base_name.dmg"
-zip_checksum_file="$zip_file.sha256"
-dmg_checksum_file="$dmg_file.sha256"
+checksum_manifest="$backup_directory/SHA256SUMS.txt"
 
 export SWIFTPM_HOME="$root_directory/.build-cache/swiftpm"
 export CLANG_MODULE_CACHE_PATH="$root_directory/.build-cache/clang"
@@ -158,8 +157,7 @@ rm -rf \
     "$release_directory" \
     "$zip_file" \
     "$dmg_file" \
-    "$zip_checksum_file" \
-    "$dmg_checksum_file"
+    "$checksum_manifest"
 mkdir -p "$app_bundle/Contents/MacOS" "$app_bundle/Contents/Resources"
 
 cp "$binary_directory/AppAtlas" "$app_bundle/Contents/MacOS/AppAtlas"
@@ -255,15 +253,12 @@ then
 fi
 (
     cd "$backup_directory"
-    shasum -a 256 "$(basename "$zip_file")" \
-        > "$(basename "$zip_checksum_file")"
-    shasum -a 256 "$(basename "$dmg_file")" \
-        > "$(basename "$dmg_checksum_file")"
+    shasum -a 256 "$(basename "$dmg_file")" "$(basename "$zip_file")" > "$(basename "$checksum_manifest")"
+    shasum -a 256 -c "$(basename "$checksum_manifest")"
 )
 
 echo "$app_display_name-Paket erstellt:"
 echo "  $app_bundle"
 echo "  $dmg_file"
-echo "  $dmg_checksum_file"
 echo "  $zip_file"
-echo "  $zip_checksum_file"
+echo "  $checksum_manifest"

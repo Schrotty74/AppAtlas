@@ -217,16 +217,14 @@ create_github_release() {
     local notes_file="$3"
     local zip_file="$4"
     local dmg_file="$5"
-    local zip_checksum_file="$6"
-    local dmg_checksum_file="$7"
+    local checksum_manifest="$6"
     local release_tag
 
     release_tag="v$version"
     GH_PROMPT_DISABLED=1 gh release create "$release_tag" \
         "$zip_file" \
         "$dmg_file" \
-        "$zip_checksum_file" \
-        "$dmg_checksum_file" \
+        "$checksum_manifest" \
         --target "$target_commit" \
         --title "AppAtlas $version" \
         --notes-file "$notes_file"
@@ -243,8 +241,7 @@ backup_directory="$(backup_directory_for_version "$version")"
 artifact_base="AppAtlas-$version-macos"
 zip_file="$backup_directory/$artifact_base.zip"
 dmg_file="$backup_directory/$artifact_base.dmg"
-zip_checksum_file="$zip_file.sha256"
-dmg_checksum_file="$dmg_file.sha256"
+checksum_manifest="$backup_directory/SHA256SUMS.txt"
 release_notes_file="$backup_directory/AppAtlas-$version-release-notes.md"
 
 git switch beta
@@ -262,8 +259,7 @@ APPATLAS_VERSION="$version" \
 require_release_artifacts \
     "$zip_file" \
     "$dmg_file" \
-    "$zip_checksum_file" \
-    "$dmg_checksum_file"
+    "$checksum_manifest"
 
 APPATLAS_ALLOW_PUSH=YES git push --set-upstream origin main
 
@@ -274,11 +270,10 @@ create_github_release \
     "$release_notes_file" \
     "$zip_file" \
     "$dmg_file" \
-    "$zip_checksum_file" \
-    "$dmg_checksum_file"
+    "$checksum_manifest"
 
 echo "Final wurde aus Beta veröffentlicht."
-echo "ZIP, DMG und SHA256-Dateien wurden erzeugt."
+echo "ZIP, DMG und SHA256SUMS.txt wurden erzeugt."
 echo "Ausgabeordner: $backup_directory"
 echo "GitHub Release wurde erstellt."
 echo "Beta-Commit: $beta_commit"
