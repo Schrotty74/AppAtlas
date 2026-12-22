@@ -30,3 +30,11 @@ katalog-*.json
 export-*.json
 *-export.json
 CHAT_HANDOFF_*.md
+
+# Secrets & certificates
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
