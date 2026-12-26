@@ -30,3 +30,9 @@ katalog-*.json
 export-*.json
 *-export.json
 CHAT_HANDOFF_*.md
+
+# Interne Notizen, nicht veröffentlichen
+/AGENTS.md
+/CHAT_TEMPLATE.md
+/NEXT_STEPS.md
+/PROJECT_CONTEXT.md
