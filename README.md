@@ -19,9 +19,9 @@
 
 AppAtlas is a native, privacy-focused SwiftUI app organizer and local software catalog for macOS. It organizes personal app collections from user-selected folders and manages icons, descriptions, links, tags, license information, and local catalog exports.
 
-> Current release: **AppAtlas 1.2.2**
+> Current release: **AppAtlas 1.2.3**
 
-[Download AppAtlas 1.2.2](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[Download AppAtlas 1.2.3](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 ## Key Features
 
@@ -92,7 +92,7 @@ The screenshots below use demo data only.
 ## Build and Install
 
 Download the current release:
-[AppAtlas 1.2.2](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[AppAtlas 1.2.3](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 When opening AppAtlas for the first time, macOS may display a warning because
 the app is not notarized with a paid Apple Developer account.
