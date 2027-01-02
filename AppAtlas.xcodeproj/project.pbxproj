@@ -502,6 +502,66 @@
 			isa = PBXBuildFile;
 			fileRef = DF376C6084554E919267ACD5 /* CatalogStore.swift */;
 		};
+		82B0F9BE6331A14019FF7671 /* CatalogStore+Enrichment.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Enrichment.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		FECAF827E4FC417759BD6642 /* CatalogStore+Enrichment.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 82B0F9BE6331A14019FF7671 /* CatalogStore+Enrichment.swift */;
+		};
+		33E46B41D87F1BC93E42BBE7 /* CatalogStore+Filters.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Filters.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		12440CC79FB6BCAD37A80415 /* CatalogStore+Filters.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 33E46B41D87F1BC93E42BBE7 /* CatalogStore+Filters.swift */;
+		};
+		9E44C9FD947E380CB8E83303 /* CatalogStore+Icons.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Icons.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		25BAF59F31BEAD8A9DD9037C /* CatalogStore+Icons.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9E44C9FD947E380CB8E83303 /* CatalogStore+Icons.swift */;
+		};
+		7E939357297C21CF598F8A15 /* CatalogStore+Metadata.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Metadata.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		5769E3BB1CFFBD52C8D77B1A /* CatalogStore+Metadata.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 7E939357297C21CF598F8A15 /* CatalogStore+Metadata.swift */;
+		};
+		8800236DD5597F0E39A124A9 /* CatalogStore+Suggestions.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Suggestions.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		DFA2B8ACFA9C12E219E12801 /* CatalogStore+Suggestions.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 8800236DD5597F0E39A124A9 /* CatalogStore+Suggestions.swift */;
+		};
+		BB9D73128C8B0CCD09A0E29D /* CatalogStore+Websites.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Sources/AppAtlas/Store/CatalogStore+Websites.swift";
+			sourceTree = SOURCE_ROOT;
+		};
+		A35109E7B2DAA23D17EE8B52 /* CatalogStore+Websites.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = BB9D73128C8B0CCD09A0E29D /* CatalogStore+Websites.swift */;
+		};
 		1987797AB6814336961040F9 /* CatalogTransferDocument.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
@@ -1029,6 +1089,12 @@
 				C7A798A0CF314C0DAF0CB8EA,
 				C44C83D6C73F455DBCEB1DF3,
 				DF376C6084554E919267ACD5,
+				82B0F9BE6331A14019FF7671,
+				33E46B41D87F1BC93E42BBE7,
+				9E44C9FD947E380CB8E83303,
+				7E939357297C21CF598F8A15,
+				8800236DD5597F0E39A124A9,
+				BB9D73128C8B0CCD09A0E29D,
 				1987797AB6814336961040F9,
 				F029EAE0EED84CB58AECEA41,
 				2A8FF413C6364F2081FDD8E9,
@@ -1165,6 +1231,12 @@
 				1478B3FF142C455BA9325FB7,
 				A7CF5F6FDEA04613941A1E3A,
 				9431382D489447A1B8BE4DA9,
+				FECAF827E4FC417759BD6642,
+				12440CC79FB6BCAD37A80415,
+				25BAF59F31BEAD8A9DD9037C,
+				5769E3BB1CFFBD52C8D77B1A,
+				DFA2B8ACFA9C12E219E12801,
+				A35109E7B2DAA23D17EE8B52,
 				1E6BE7B15BE04651B6500D6D,
 				257DC604FA274D73AB30C76E,
 				BBDFC7B5CD5D4E84A0FCCE6B,

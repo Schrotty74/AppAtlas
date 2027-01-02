@@ -39,7 +39,12 @@ blockiert.
 ## Wichtige Einstiegspunkte
 
 - `Sources/AppAtlas/AppAtlasApp.swift`: App- und Menüstart
-- `Sources/AppAtlas/Store/CatalogStore.swift`: zentraler Katalogzustand
+- `Sources/AppAtlas/Store/CatalogStore.swift`: zentraler Katalogzustand,
+  Laden, Speichern und Scan-Übernahme
+- `Sources/AppAtlas/Store/CatalogStore+*.swift`: Erweiterungen für Filter,
+  Online-Aktualisierung, Metadaten, Vorschläge, Websites und Icons
+- `Tests/AppAtlasTests/CatalogManagementTests*.swift`: Katalogtests, nach
+  Themen aufgeteilt; gemeinsame Helfer in der Datei ohne Zusatz
 - `Sources/AppAtlas/Scanner/VolumeScanner.swift`: Ordnerscan
 - `Sources/AppMetadataKit/EnrichableApp.swift`: gemeinsame Schnittstelle für
   Metadatenanreicherung
