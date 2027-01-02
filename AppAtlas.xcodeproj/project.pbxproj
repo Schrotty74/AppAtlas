@@ -292,6 +292,16 @@
 			isa = PBXBuildFile;
 			fileRef = BD5F06B3600349599D94F1CE /* SVGIconRenderer.swift */;
 		};
+		405E976E7ADB1068203AC020 /* SetappCatalogMetadataCache.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Sources/AppAtlas/Import/SetappCatalogMetadataCache.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		397D8B4E6169CE688099CC58 /* SetappCatalogMetadataCache.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 405E976E7ADB1068203AC020 /* SetappCatalogMetadataCache.swift */;
+		};
 		CFE72C2A469A4132A0745453 /* TSVImporter.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
@@ -998,6 +1008,7 @@
 				6F0E5BB93E7C4793942AE150,
 				A3D814A040AC44949B41DB2B,
 				BD5F06B3600349599D94F1CE,
+				405E976E7ADB1068203AC020,
 				CFE72C2A469A4132A0745453,
 				D44119A539304AF2A9AEA7A0,
 				38B607AAED944936AE4569FA,
@@ -1133,6 +1144,7 @@
 				D0BE20907A62491199503A57,
 				AC879B05DB4F4CFEBC101A25,
 				548753EFE6B645A68BECE4CE,
+				397D8B4E6169CE688099CC58,
 				DEA33A87FF444D2AADFDA4FD,
 				091F717DC88746A7BE84BFFA,
 				C178B668AF954CA19080D069,
