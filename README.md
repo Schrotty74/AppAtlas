@@ -1,4 +1,4 @@
-# AppAtlas
+# AppAtlas for macOS – Local App Catalog & Software Organizer
 
 [Deutsch](README.de.md)
 
@@ -7,44 +7,43 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Schrotty74/AppAtlas/actions/workflows/ci.yml"><img src="https://github.com/Schrotty74/AppAtlas/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Swift-6.0-orange?logo=swift" alt="Swift 6.0">
   <img src="https://img.shields.io/badge/macOS-14%2B-blue?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/License-GPL--3.0-green" alt="GPL-3.0">
   <img src="https://img.shields.io/github/v/release/Schrotty74/AppAtlas" alt="Release">
   <img src="https://img.shields.io/github/downloads/Schrotty74/AppAtlas/total" alt="Downloads">
   <img src="https://img.shields.io/badge/Privacy-Audited-brightgreen" alt="Privacy Audited">
-  <a href="https://discord.gg/RbsvqRCPQ"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/Zy93AaYFaj"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-AppAtlas is a native, privacy-focused SwiftUI app for macOS. It organizes
-personal app collections from user-selected folders and manages icons,
-descriptions, links, tags, license information, and local catalog exports.
+AppAtlas is a native, privacy-focused SwiftUI app organizer and local software catalog for macOS. It organizes personal app collections from user-selected folders and manages icons, descriptions, links, tags, license information, and local catalog exports.
 
-> Current release: **AppAtlas 1.2.2**
+> Current release: **AppAtlas 1.2.3**
 
-[Download AppAtlas 1.2.2](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[Download AppAtlas 1.2.3](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 ## Key Features
 
-- Scan freely selected folders in read-only mode and filter out technical data
-  and typical backup archives.
-- Permanently exclude local folders and custom file extensions from scans.
+- Scan freely selected folders in read-only mode, filter technical data and
+  typical backup archives, and permanently exclude local folders or custom file
+  extensions.
 - Compare new, changed and removed files with the catalog on repeated scans.
-- Manually add, edit and delete app entries.
-- Tag apps and filter them through the sidebar or search.
-- Move local app files to the Trash only after explicit confirmation.
-- Manage descriptions, links and high-quality icons.
-- Update missing metadata manually through "Update Catalog".
-- Use locally cached Homebrew and Setapp catalogs after an explicit online update;
-  normal scans do not contact either service.
+- Manually add, edit and delete app entries; move local app files to the Trash
+  only after explicit confirmation; delete the complete catalog when required.
+- Tag apps, search by name, description, category, folder and tags, and use
+  hierarchical categories and subfolders.
+- Manage descriptions, links and high-quality icons; store icons locally as
+  original files and fast thumbnails.
+- Update missing metadata manually and view catalog statistics, including
+  categories, storage usage and missing metadata.
+- Use locally cached Homebrew and Setapp catalogs after an explicit online
+  update; normal scans do not contact either service.
 - Review uncertain matches with source labels before accepting or rejecting
   them.
 - Configure online lookups, parallel processing and extended search locally.
 - Manage per-app website prompts through an exclusion list.
 - Translate foreign-language descriptions locally before saving them.
-- Store icons locally as original files and fast thumbnails.
-- Search apps by name, description, category, folder and tags.
-- Use hierarchical categories and subfolders.
 - Use an app assistant with optional Reddit research.
 - Import, export and delete themes.
 - Use native Liquid Glass effects for controls and cards on macOS 26 and
@@ -52,10 +51,8 @@ descriptions, links, tags, license information, and local catalog exports.
 - Export and import the catalog as JSON, optionally without license data,
   unencrypted or password-protected with AES-256-GCM.
 - Configure backup reminders for regular catalog exports.
-- View catalog statistics with categories, storage usage and missing metadata.
-- Import license data from JSON and CSV files.
-- Store private license data in the macOS Keychain.
-- Delete individual apps or the complete catalog.
+- Import license data from JSON and CSV files and store private license data
+  in the macOS Keychain.
 - Create privacy-conscious bug reports for email or Codex.
 - Use the interface in English or German.
 
@@ -95,19 +92,19 @@ The screenshots below use demo data only.
 ## Build and Install
 
 Download the current release:
-[AppAtlas 1.2.2](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[AppAtlas 1.2.3](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 When opening AppAtlas for the first time, macOS may display a warning because
 the app is not notarized with a paid Apple Developer account.
 
-To open the app anyway:
+On current macOS versions, if Gatekeeper blocks an official AppAtlas download:
 
-1. Right-click the app file.
-2. Select **Open**.
-3. Click **Open** or **Open Anyway** in the dialog that appears.
+1. Try to open `AppAtlas.app` normally once so macOS registers the blocked launch.
+2. Open **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Click **Open Anyway** for AppAtlas.
+4. Confirm the warning by clicking **Open** and authenticate if macOS asks you to.
 
-Alternatively, open **System Settings -> Privacy & Security** and confirm
-**Open Anyway** at the bottom of the page.
+The **Open Anyway** option is only shown for a limited time after the blocked launch attempt. Only override Gatekeeper for an AppAtlas build obtained from the official GitHub release. This creates an exception for that specific app and does not disable Gatekeeper system-wide.
 
 For development checks:
 
@@ -168,7 +165,11 @@ bug report dialog that creates a privacy-conscious report for email or for
 pasting into Codex.
 
 Community support and discussions are available on
-[Discord](https://discord.gg/RbsvqRCPQ).
+[Discord](https://discord.gg/Zy93AaYFaj).
+
+## Repo activity
+
+![Repobeats analytics image](https://repobeats.axiom.co/api/embed/a62a19766e062217bd19acfb3e481180f8459990.svg "Repobeats analytics image")
 
 ## License
 
