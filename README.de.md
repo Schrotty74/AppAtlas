@@ -11,24 +11,27 @@ ordnet persönliche App-Sammlungen aus frei wählbaren Ordnern und verwaltet
 Icons, Beschreibungen, Links, Tags, Lizenzinformationen und lokale
 Katalogexporte.
 
-> Aktueller Release: **AppAtlas 1.2.2**
+> Aktueller Release: **AppAtlas 1.2.3**
 
-[AppAtlas 1.2.2 herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[AppAtlas 1.2.3 herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 ## Funktionen
 
-- Frei wählbare Ordner rein lesend scannen und technische Daten sowie typische
-  Backup-Archive herausfiltern.
-- Lokale Ordner und selbst definierte Dateiendungen dauerhaft vom Scan
-  ausschließen.
+- Frei wählbare Ordner rein lesend scannen, technische Daten und typische
+  Backup-Archive herausfiltern sowie lokale Ordner oder eigene Dateiendungen
+  dauerhaft ausschließen.
 - Neue, geänderte und entfernte Dateien bei erneuten Scans mit dem Katalog
   abgleichen.
-- Apps manuell hinzufügen, bearbeiten und löschen.
-- Apps mit eigenen Tags markieren und über die Sidebar oder Suche filtern.
-- Lokale App-Dateien nur nach ausdrücklicher Bestätigung in den Papierkorb
-  legen.
-- Beschreibungen, Links und hochwertige Icons verwalten.
-- Fehlende Metadaten bewusst über „Katalog aktualisieren“ ergänzen.
+- Apps manuell hinzufügen, bearbeiten und löschen; lokale App-Dateien nur nach
+  ausdrücklicher Bestätigung in den Papierkorb legen; bei Bedarf den gesamten
+  Katalog löschen.
+- Apps mit Tags markieren, über Namen, Beschreibungen, Kategorien, Ordner und
+  Tags durchsuchen sowie hierarchische Kategorien und Unterordner verwenden.
+- Beschreibungen, Links und hochwertige Icons verwalten; Icons lokal als
+  Originale und schnelle Vorschaubilder speichern.
+- Fehlende Metadaten bewusst über „Katalog aktualisieren“ ergänzen und
+  Katalogstatistiken zu Kategorien, Speicherbedarf und fehlenden Metadaten
+  anzeigen.
 - Homebrew- und Setapp-Kataloge nach einer bewussten Online-Aktualisierung lokal
   verwenden; normale Scans kontaktieren beide Dienste nicht.
 - Unsichere Treffer mit Quellenangabe unter „Zu prüfen“ bestätigen oder
@@ -36,20 +39,15 @@ Katalogexporte.
 - Online-Abfragen, Parallelität und erweiterte Suche lokal konfigurieren.
 - Website-Rückfragen pro App über eine Ausschlussliste verwalten.
 - Fremdsprachige Beschreibungen vor dem Speichern lokal übersetzen.
-- Icons lokal als separate Originale und schnelle Vorschaubilder speichern.
-- Apps über Namen, Beschreibungen, Kategorien, Ordner und Tags durchsuchen.
-- Hierarchische Kategorien und Unterordner verwenden.
-- App-Assistent mit optionaler Reddit-Recherche.
+- App-Assistent mit optionaler Reddit-Recherche nutzen.
 - Themes importieren, exportieren und löschen.
 - Native Liquid-Glass-Effekte für Bedienelemente und Karten ab macOS 26 mit
   kompatibler Darstellung auf älteren macOS-Versionen.
 - Katalog als JSON exportieren und importieren, wahlweise ohne Lizenzdaten,
   unverschlüsselt oder passwortgeschützt mit AES-256-GCM.
 - Konfigurierbare Backup-Erinnerung für regelmäßige Katalogexporte.
-- Katalogstatistik mit Kategorien, Speicherbedarf und fehlenden Metadaten.
-- Lizenzdaten aus JSON- und CSV-Dateien importieren.
-- Private Lizenzdaten im macOS-Schlüsselbund speichern.
-- Einzelne Apps oder den gesamten Katalog löschen.
+- Lizenzdaten aus JSON- und CSV-Dateien importieren und private Lizenzdaten im
+  macOS-Schlüsselbund speichern.
 - Datensparsamen Fehlerbericht für E-Mail oder Codex erstellen.
 - Deutsche und englische Oberfläche.
 
@@ -89,20 +87,19 @@ Die folgenden Screenshots zeigen ausschließlich Demo-Daten.
 ## Build und Installation
 
 Aktuellen Release herunterladen:
-[AppAtlas 1.2.2](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.2/AppAtlas-1.2.2-macos.dmg)
+[AppAtlas 1.2.3](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg)
 
 Beim ersten Öffnen zeigt macOS möglicherweise eine Warnung, da AppAtlas nicht
 mit einem kostenpflichtigen Apple Developer Account notarisiert ist.
 
-So öffnest du die App trotzdem:
+Wenn Gatekeeper einen offiziellen AppAtlas-Download auf einer aktuellen macOS-Version blockiert:
 
-1. Rechtsklick auf die App-Datei.
-2. „Öffnen“ wählen.
-3. Im erscheinenden Dialog erneut „Öffnen“ beziehungsweise „Trotzdem öffnen“
-   anklicken.
+1. `AppAtlas.app` einmal normal zu öffnen versuchen, damit macOS den blockierten Start registriert.
+2. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen und zum Bereich **Sicherheit** scrollen.
+3. Bei AppAtlas auf **Dennoch öffnen** klicken.
+4. Die Warnung mit **Öffnen** bestätigen und bei Bedarf authentifizieren.
 
-Alternativ kannst du unter **Systemeinstellungen -> Datenschutz & Sicherheit**
-ganz unten **Trotzdem öffnen** bestätigen.
+Die Option **Dennoch öffnen** wird nach einem blockierten Startversuch nur für begrenzte Zeit angezeigt. Gatekeeper nur für eine AppAtlas-Version übersteuern, die aus dem offiziellen GitHub-Release stammt. Dadurch wird nur für diese konkrete App eine Ausnahme angelegt; Gatekeeper wird nicht systemweit deaktiviert.
 
 Für Entwicklungsprüfungen:
 
